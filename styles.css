@@ -1,0 +1,143 @@
+body{
+    margin:0;
+    padding:0;
+    background: url(../../asset/images/CollegeResto/Background2.png);
+    color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: flex-start;
+    padding:0 50px ;
+    height: 70px;
+    align-items: center;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    justify-content: center;
+    
+}
+.nav1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo{
+    color: orange;
+    font-size: 30px;
+    font-weight: 400;
+    margin-right: 300px;
+}
+.links li{
+    font-size: 19px;
+    color: orange;
+    cursor: pointer;
+}
+.icons {
+    display: flex;
+    gap:20px;
+    
+}
+.icons i{
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+#navlinks{
+    counter-reset: white;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    margin-top: 80px;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    padding-left:240px ;
+    align-items: start;
+    
+}
+.left1{
+    font-size: 30px;
+    font-style: italic;
+}
+.left2{
+    font-size: 85px;
+    font-weight: 600;
+}
+.left3{
+    font-size: 27px;
+    font-style: italic;
+    color: orange;
+    margin-bottom: 15px;
+}
+.left4{
+    border: 2px solid white;
+    padding: 5px 15px;
+    border-radius: 30px;
+}
+.food{
+    border: 2px solid white;
+    border-radius: 50%;
+
+}
+#food{
+    background:url(../../asset/images/CollegeResto/food.png);
+    width:300px;
+    height: 300px;
+    background-size: cover;
+}
+.items{
+    display: flex;
+    padding-bottom: 100px;
+    margin-top: 30px;
+    gap: 30px;
+    justify-content: center;
+}
+#food1,
+#food2,#food3,
+#food4{
+    border: 2px sloid white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+
+}
+#food1{
+    background: url(../../asset/images/CollegeResto/food1.png);
+    background-size: cover;
+}
+#food2{
+    background: url(../../asset/images/CollegeResto/food2.png);
+    background-size: cover;
+}
+#food3{
+    background: url(../../asset/images/CollegeResto/food3.png);
+    background-size: cover;
+}
+#food4{
+    background: url(../../asset/images/CollegeResto/food4.png);
+    background-size: cover;
+}
+.navbar .links li a {
+    color: white;
+    font-weight: 500;     
+   margin-left: 60px;  
+   padding: 5px;
+   margin: 0px;
+   gap: 20px;
+
+
+
+}

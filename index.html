@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../Restaurent/styles.css">
+</head>
+<body>
+    <div class="main">
+        <!-- <div class="navbar">
+             <div class="logo">CollegeResto</div>
+            <div class="nav-1">
+               
+            <ul class="links">
+                <li>Home</li>
+                <li>Menu</li>
+                <li>About</li>
+                <li>Location</li>
+                <li>Contact</li>
+            </ul>
+             <div class="icons"><i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bars"></i>
+        </div> -->
+            <!-- </div> --> 
+            <nav class="navbar">
+  <div class="logo">CollegeResto</div>
+  <ul class="links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Location</a></li>
+    <li><a href="#">Contact</a></li>
+
+    <!-- moved inside links -->
+    <li class="icons">
+      <i class="fas fa-search"></i>
+      <i class="fas fa-bars" id="menuBtn"></i>
+    </li>
+  </ul>
+</nav>
+
+           
+        </div>
+    </div>
+    <div class="hero">
+        <div class="left">
+    <div class="left1">Are You Hungry?</div>
+    <div class="left2">Don't Wait</div>
+    <div class="left3">Let start to order food now</div>
+    <div class="left4">Check out Menu</div>
+
+    <!-- Put items here -->
+    <div class="items">
+        <div id="food1"></div>
+        <div id="food2"></div>
+        <div id="food3"></div>
+        <div id="food4"></div>
+    </div>
+</div>
+
+        <div class="food" id="food">
+        </div>
+        
+    </div>
+<script>
+    let food=document.getElementById("food");
+    let food1=document.getElementById("food1");
+    let food2=document.getElementById("food2");
+    let food3=document.getElementById("food3");
+    let food4=document.getElementById("food4");
+food1.addEventListener("click",()=>{
+food.style.backgroundImage="url('../../asset/images/CollegeResto/food1.png')";
+});
+food2.addEventListener("click",()=>{
+food.style.backgroundImage="url('../../asset/images/CollegeResto/food2.png')";
+});
+food3.addEventListener("click",()=>{
+food.style.backgroundImage="url('../../asset/images/CollegeResto/food3.png')"; 
+ });
+food4.addEventListener("click",()=>{
+food.style.backgroundImage="url('../../asset/images/CollegeResto/food4.png')";
+});
+</script> 
+
+
+
+
+</body>
+</html>
